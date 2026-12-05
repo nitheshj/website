@@ -16,6 +16,6 @@ He holds a Ph.D. in Operations Research from Northeastern University, where his 
 
 ### Education
 
-- **Ph.D., Operations Research**, Northeastern University, 2024
-- **M.S., Operations Research**, Northeastern University, 2017
-- **B.Tech., Mechanical Engineering**, Indian Institute of Technology, Dhanbad, 2012
+- **Ph.D., Operations Research**, Northeastern University
+- **M.S., Operations Research**, Northeastern University
+- **B.Tech., Mechanical Engineering**, Indian Institute of Technology, Dhanbad
