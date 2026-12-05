@@ -1,0 +1,29 @@
+/* Site overrides for the risotto theme (loaded after risotto.css) */
+
+/* Sidebar avatar: the theme sizes it as a 1.5rem inline logo */
+img.about__logo {
+    display: block;
+    width: 10rem;
+    height: 10rem;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 1rem;
+}
+
+.about__title {
+    display: block;
+}
+
+/* Sidebar social icons */
+.aside__social-links li {
+    margin-right: 0.6rem;
+}
+
+.aside__social-links i {
+    font-size: 1.5rem;
+}
+
+/* Homepage section previews */
+.home-section__more {
+    margin-top: -0.75rem;
+}

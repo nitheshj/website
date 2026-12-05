@@ -1,0 +1,18 @@
+{{/* Local override of risotto's index.html: intro, then a preview of each section
+     listed in params.homepage.sections. A section's preview is its content above
+     the <!--more--> divider. */}}
+{{ define "main" }}
+    {{ .Content }}
+
+    {{ range site.Params.homepage.sections }}
+        {{ with site.GetPage . }}
+        <section class="home-section">
+            <h2>{{ .Title }}</h2>
+            {{ .Summary }}
+            {{ if .Truncated }}
+            <p class="home-section__more"><a href="{{ .RelPermalink }}">→ All {{ lower .Title }}</a></p>
+            {{ end }}
+        </section>
+        {{ end }}
+    {{ end }}
+{{ end }}

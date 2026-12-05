@@ -1,11 +1,13 @@
 baseURL = "https://nitheshj.github.io/"
 title = "Nithesh Javvaji"
+copyright = "© Nithesh Javvaji"
 locale = "en"
 defaultContentLanguage = "en"
+disablePathToLower = true
 
 [module]
   [[module.imports]]
-    path = "github.com/luizdepra/hugo-coder"
+    path = "github.com/joeroe/risotto"
 
 [markup.goldmark.renderer]
   unsafe = true
@@ -13,65 +15,68 @@ defaultContentLanguage = "en"
 [params]
   author = "Nithesh Javvaji"
   description = "Nithesh Javvaji, Machine Learning Scientist"
-  keywords = "machine learning,optimization,causal inference,operations research"
-  info = "Machine Learning Scientist"
-  avatarURL = "images/avatar.jpg"
-  dateFormat = "January 2, 2006"
-  since = 2019
-  colorScheme = "auto"
-  hideColorSchemeToggle = false
 
-[[params.social]]
-  name = "Github"
-  icon = "fa-brands fa-github fa-2x"
-  weight = 1
+# Color palette: base16-dark, base16-light, gruvbox-dark, gruvbox-light
+[params.theme]
+  palette = "base16-dark"
+
+# Homepage: sections previewed below the intro (content above <!--more-->)
+[params.homepage]
+  sections = ["experience", "projects", "publications"]
+
+# Sidebar: avatar, name, tagline
+[params.about]
+  title = "Nithesh Javvaji"
+  description = "Machine Learning Scientist"
+  logo_image = "images/avatar.jpg"
+
+# Sidebar: social links (Font Awesome 6 / Academicons classes)
+[[params.socialLinks]]
+  icon = "fa-brands fa-github"
+  title = "GitHub"
   url = "https://github.com/nitheshj"
 
-[[params.social]]
-  name = "LinkedIn"
-  icon = "fa-brands fa-linkedin fa-2x"
-  weight = 2
+[[params.socialLinks]]
+  icon = "fa-brands fa-linkedin"
+  title = "LinkedIn"
   url = "https://linkedin.com/in/nitheshj"
 
-[[params.social]]
-  name = "Google Scholar"
-  icon = "fa-brands fa-google-scholar fa-2x"
-  weight = 3
+[[params.socialLinks]]
+  icon = "ai ai-google-scholar"
+  title = "Google Scholar"
   url = "https://scholar.google.com/citations?user=ol8FJoAAAAAJ&hl=en"
 
-[[params.social]]
-  name = "X"
-  icon = "fa-brands fa-x-twitter fa-2x"
-  weight = 4
+[[params.socialLinks]]
+  icon = "fa-brands fa-x-twitter"
+  title = "X"
   url = "https://twitter.com/nitheshjav"
 
-[[params.social]]
-  name = "Email"
-  icon = "fa-solid fa-envelope fa-2x"
-  weight = 5
+[[params.socialLinks]]
+  icon = "fa-solid fa-envelope"
+  title = "Email"
   url = "mailto:nithesh.javvaji@gmail.com"
 
 [[menu.main]]
   name = "About"
   weight = 1
-  url = "about/"
+  url = "/about/"
 
 [[menu.main]]
   name = "Experience"
   weight = 2
-  url = "experience/"
+  url = "/experience/"
 
 [[menu.main]]
   name = "Projects"
   weight = 3
-  url = "projects/"
+  url = "/projects/"
 
 [[menu.main]]
   name = "Publications"
   weight = 4
-  url = "publications/"
+  url = "/publications/"
 
 [[menu.main]]
   name = "Résumé"
   weight = 5
-  url = "files/Nithesh_Javvaji_Resume.pdf"
+  url = "/files/Nithesh_Javvaji_Resume.pdf"

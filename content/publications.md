@@ -6,6 +6,8 @@ title = "Publications"
 Jichen Zhu, Jennifer Villareale, Nithesh Javvaji, Sebastian Risi, Mathias Löwe, Rush Weigelt, Casper Harteveld<br>
 *CHI Conference on Human Factors in Computing Systems*, 2021 · [DOI](https://doi.org/10.1145/3411764.3445307)
 
+<!--more-->
+
 **Preliminary Development and Evaluation of the Mini Player Experience Inventory (mPXI)**<br>
 Casper Harteveld, Nithesh Javvaji, Tiago Machado<br>
 *Annual Symposium on Computer-Human Interaction in Play (CHI PLAY)*, 2020 · [DOI](https://doi.org/10.1145/3383668.3419877) · [Video](https://youtu.be/vfp0uc45QZA)
