@@ -1,0 +1,12 @@
+{{/* Local override of hugo-coder's empty home/extensions.html: short bio below the social icons.
+     The home container is a one-row flexbox, so let it wrap and give the bio a full row.
+     Hugo Coder sets 1rem = 10px, so 70rem is 700px. */}}
+{{ with site.Params.bio }}
+<style>
+  .container.centered { flex-wrap: wrap; align-content: center; }
+  .home-bio { flex-basis: 100%; max-width: 70rem; margin: 2rem auto 0; text-align: center; line-height: 1.6; }
+</style>
+<div class="home-bio">
+  {{ . | markdownify }}
+</div>
+{{ end }}

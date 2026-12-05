@@ -13,8 +13,9 @@ defaultContentLanguage = "en"
 [params]
   author = "Nithesh Javvaji"
   description = "Nithesh Javvaji, Machine Learning Scientist"
-  keywords = "machine learning,optimization,causal inference,operations research"
+  keywords = "machine learning,optimization,causal inference,computational interaction,operations research"
   info = "Machine Learning Scientist"
+  bio = "I work to build robust and safe machine learning systems at scale, currently at [Metropolis Technologies](https://www.metropolis.io).\n\nMy research interests include studying human-AI interaction under uncertainty, computational interaction, and human-centered AI."
   avatarURL = "images/avatar.jpg"
   dateFormat = "January 2, 2006"
   since = 2019
