@@ -1,5 +1,5 @@
 +++
-title = "Projects"
+title = "Prototyping"
 +++
 
 **[StudyCrafter](https://studycrafter.com/)**<br>

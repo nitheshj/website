@@ -63,7 +63,7 @@ defaultContentLanguage = "en"
   url = "experience/"
 
 [[menu.main]]
-  name = "Projects"
+  name = "Prototyping"
   weight = 3
   url = "projects/"
 
@@ -73,6 +73,11 @@ defaultContentLanguage = "en"
   url = "publications/"
 
 [[menu.main]]
-  name = "Résumé"
+  name = "Posts"
   weight = 5
+  url = "posts/"
+
+[[menu.main]]
+  name = "Résumé"
+  weight = 6
   url = "files/Nithesh_Javvaji_Resume.pdf"
